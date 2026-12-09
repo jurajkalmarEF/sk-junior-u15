@@ -646,60 +646,82 @@ SHK
 FEN
 1
 Detail zápasu
+08.12.
 VIL
-08.12. 18:45
+4
+6. kolo
 SAB
-6. kolo
+2
 Detail zápasu
+08.12.
 VIK
-08.12. 18:45
+3
+6. kolo
 FEY
-6. kolo
+2
 Detail zápasu
+08.12.
 FCB
-08.12. 21:00
+3
+6. kolo
 SLA
-6. kolo
+5
 Detail zápasu
+08.12.
 BAR
-08.12. 21:00
+2
+6. kolo
 MCI
-6. kolo
+1
 Detail zápasu
+08.12.
 ROM
-08.12. 21:00
+0
+6. kolo
 SPO
-6. kolo
+0
 Detail zápasu
+08.12.
 AVL
-08.12. 21:00
+1
+6. kolo
 PSG
-6. kolo
+1
 Detail zápasu
+08.12.
 MUN
-08.12. 21:00
+1
+6. kolo
 LEI
-6. kolo
+1
 Detail zápasu
+08.12.
 NAP
-08.12. 21:00
+2
+6. kolo
 BRU
-6. kolo
+1
 Detail zápasu
+08.12.
 AEK
-08.12. 21:00
-GAL
+3
 6. kolo
+GAL
+3
 Detail zápasu
 BET
-09.12. 18:45
+09.12.
+0
 COM
 6. kolo
+0
 Detail zápasu
 SLB
-09.12. 18:45
+09.12.
+0
 SHK
 6. kolo
+1
 Detail zápasu
 LIV
 09.12. 21:00
@@ -916,11 +938,11 @@ LSK
 POR
 8. kolo
 Detail zápasu
+Štadión v troskách, domov nedostupný. Súper Slovana prežíva príbeh, ktorý bolí
+Hrozné miesto, nie je tam čo robiť. Hráči NHL by jedno mesto najradšej vyškrtli z mapy
+V nohe má skrutku, varí a číta Bibliu. Sýkora sa chce vrátiť do NHL skôr, ako sa čakalo
 Krvavý kúpeľ v olympijskom bazéne. Maďari boli pokorení, ale súboj bez tankov vyhrali
-Príde Tatar do Trenčína? Kto sa nepose*e z Nitry? + Lukošík o kabíne Slovana (Hokejový BOSS)
-Tréner fajčil jednu od druhej a hráčky zjedli žolíka. Slovenská hádzaná mala vo svete cveng
-Z Detroitu utekajú hviezdy, no jedna musí zostať. Koho čakajú ťažké roky? | Corski & Fenski #6
-Zdechovský o chobotnici v ŽSR: Vieme, kto a ako je prepojený na politikov. Používame softvér FBI
+Prieskum NMS: Koalíciu PS a Demokratov by volilo 25 percent opýtaných, Smer za nimi výrazne zaostáva
 Členovia
 /
 Erik Viskup
@@ -977,6 +999,19 @@ P
 Celkovo	149	8432	45	2	0	0
 Správy z Futbalnetu
 
+Slovenský futbalový zväz dlhuje rozhodcom odmeny za zápasy, niektorým ešte od leta.
+
+Rozhodcovia vstupujú do štrajkovej pohotovosti. SFZ im dlhuje odmeny, ministerstvo sa bráni
+
+Sportnet, TASR
+
+∙
+
+dnes 17:13
+
+∙
+3
+
 Hrajúci tréner chce dostať klub späť na futbalovú mapu.
 
 Futbal tu takmer zanikol, no teraz valcujú súperov. Nováčik má skóre 47:3 a ani raz nezaváhal
@@ -985,7 +1020,7 @@ Peter Cingel
 
 ∙
 
-dnes 08:00
+ut 08:00
 
 FC Poprad – Stráže ocenil svojich najlepších.
 
@@ -1046,23 +1081,24 @@ DAC sa baví futbalom, Slovan má hlavy v smútku. Rozdiel na čele je opäť dv
 
 ne 22:41
 
+Aleksandar Čavrič získal so Slovanom desať trofejí.
+
+Slovan si zamiloval, odmietol veľa ponúk. Reprezentácia? Videl som sa v nej, vraví
+
+Miroslav Kováčik
+
+∙
+
+dnes 07:05
+
+∙
+5
+
 Košice zvíťazili na domácom štadióne prvýkrát od septembra.
 
 Košice ukončili domácu mizériu vo veľkom štýle. Podbrezovú zdolali rozdielom triedy
 
 ne 19:58
-
-DAC doma zvíťazil štvrtýkrát v rade.
-
-Dunajská Streda potvrdzuje dominanciu. S debaklom odchádza aj Skalica
-
-ne 17:24
-
-Sledovali ste s nami ONLINE prenos zo zápasu 17. kola Niké ligy: FC Košice - FK Železiarne Podbrezová.
-
-Niké liga: Košice doma jednoznačne zdolali Podbrezovú
-
-ne 15:00
 
 Načítať ďalšie
 Späť na vrch
@@ -1095,7 +1131,7 @@ Personalizovaná reklama a obsah, meranie reklamy a obsahu, prieskum cieľových
 Uchovávanie alebo prístup k informáciám na zariadení
 Ďalšie informácie
 
-Vaše osobné údaje budú spracúvané a informácie z vášho zariadenia (súbory cookie, jedinečné identifikátory a ďalšie údaje o zariadení) môže ukladať 530 partnerov, môžu k nim pristupovať a môžu s nimi byť zdieľané alebo môžu byť využívané konkrétne týmto webom. Zoznam partnerov
+Vaše osobné údaje budú spracúvané a informácie z vášho zariadenia (súbory cookie, jedinečné identifikátory a ďalšie údaje o zariadení) môže ukladať 531 partnerov, môžu k nim pristupovať a môžu s nimi byť zdieľané alebo môžu byť využívané konkrétne týmto webom. Zoznam partnerov
 
 Niektorí dodávatelia môžu spracúvať vaše osobné údaje na základe oprávneného záujmu, proti ktorému môžete vzniesť námietku pomocou možností nižšie. Dole na tejto stránke alebo v ponuke webu nájdite odkaz, pomocou ktorého môžete spravovať alebo odvolať súhlas v nastaveniach ochrany súkromia a súborov cookie.
 
